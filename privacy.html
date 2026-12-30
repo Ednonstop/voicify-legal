@@ -58,7 +58,8 @@
         <ul>
             <li>Events about how you use the App, for example which features, voices, effects or languages you choose, the length of a text, the duration of a recording or video, export settings and error messages</li>
             <li>Device and app information, such as device model, iOS version, app version, language and approximate region derived from your IP address</li>
-            <li>A random identifier created by the analytics service, and whether you have Voizu Pro</li>
+            <li>Identifiers that are not linked to your name: random ones created by the analytics services, and the identifier for vendor (IDFV), which iOS gives to our apps on your device</li>
+            <li>Whether you have Voizu Pro</li>
         </ul>
         <p>If you use a voice clone, analytics receive only a random ID of that clone, never the name you gave it.</p>
         <p>We use <strong>Google Firebase Crashlytics</strong> to find and fix crashes. If the App crashes, Crashlytics receives a technical crash report (where in the code the crash happened, the state of the App and the device, the device model, iOS and app versions, and the usage events just before the crash) and a random installation identifier.</p>
@@ -68,8 +69,8 @@
         <p>Subscriptions and the Lifetime purchase are processed by <strong>Apple</strong>. We use <strong>RevenueCat</strong> to manage access to Voizu Pro. RevenueCat receives:</p>
         <ul>
             <li>An anonymous app user identifier and your purchase history (plan, purchase and renewal dates, trial and subscription status)</li>
-            <li>Device and app information needed to validate purchases</li>
-            <li>The analytics identifier described above, so purchase events can be matched with anonymous usage data</li>
+            <li>Device and app information needed to validate purchases, including the IDFV</li>
+            <li>The identifier that Amplitude uses, so purchase events can be matched with anonymous usage data</li>
         </ul>
         <p>We never receive your name, Apple ID, email address or payment details.</p>
 
@@ -112,7 +113,7 @@
         <p>Depending on where you live (for example under the GDPR in the EU, EEA and UK, or under California law), you may have the right to access, correct or delete personal data about you, to object to or restrict its processing, and to receive it in a portable format. The App has no accounts, so we hold no data linked to your name. To make a request, contact us and we will help with any data we can find for your device. You can also:</p>
         <ul>
             <li>Revoke microphone or Photos access in iOS Settings</li>
-            <li>Reset the analytics and crash report identifiers by deleting and reinstalling the App</li>
+            <li>Reset the identifiers used for analytics and crash reports by deleting and reinstalling the App. The IDFV changes only after all our apps are deleted from the device.</li>
             <li>Manage or cancel subscriptions in your Apple ID settings</li>
         </ul>
         <p>We do not sell your personal information and do not share it for cross-context behavioral advertising.</p>
